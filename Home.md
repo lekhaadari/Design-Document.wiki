@@ -20,7 +20,7 @@ and checks in at the library with the department and subject that they are study
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
 ​
-We are dealing with students' : department, subject, check-in duration, location(?)
+We are dealing with students' : department, subject, check-in duration, location(?), friends
 class: student
 struct: color
 
