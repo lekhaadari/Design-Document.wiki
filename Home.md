@@ -42,23 +42,25 @@ we will need firebase
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1 : create student model
-- task 2 : set up firebase and cocoa pods
-- task 3 : set up drop down selection menus
-- task 4 : set up table view feed
-- task 5 : set up filtered feeds
-- task 6 : set up messaging
-- task 7 : find and fix bugs
-- task 8 : polish
+- task 1 : set up firebase / cocoa pods
+- task 2 : do authentication / login
+- task 3 : create student model
+- task 4 : set up drop down selection menus (single view controller)
+- task 5 : set up table view feed (single view controller)
+- task 6 : set up filtered feeds (two single view controllers)
+- task 7 : set up messaging (single view controller)
+- task 8 : find and fix bugs
+- task 9 : polish
 
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1 : drop down selection menus
-- task 2 : feed
-- task 3 : filtered feeds
-- task 4 : messaging services
-- task 5 : gps location(?)
+- task 1 : login menu
+- task 2 : drop down selection menus
+- task 3 : feed
+- task 4 : filtered feeds
+- task 5 : messaging services
+- task 6 : gps location(?)
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
